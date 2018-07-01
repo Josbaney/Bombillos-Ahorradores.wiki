@@ -1,0 +1,3 @@
+**PROCEDIMIENTO INICIAL**
+
+- Para abrir el bombillo, el consejo fundamental es realizar tres puntos de corte con cuchillo tipo cierra o segueta. Luego utilice un destornillador de paleta fino y abra la capsula. Tenga cuidado mientras abra de no aplicar mucha presión sobre el vidrio del bombillo y pueda partirlo. Identifique la conexión a la corriente AC, y para mayor facilidad en el trabajo suelte la soldadura para iniciar el proceso de diagnóstico y reparación. Al finalizar la reparación, podrá soldar nuevamente.
